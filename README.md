@@ -1,35 +1,69 @@
-# janSetu_ui1-rd
+# JanSetu
 
-This is a [Next.js](https://nextjs.org) project bootstrapped with [v0](https://v0.app).
+JanSetu is a modern, scalable, and highly interactive frontend platform designed to bridge the gap between communities and NGOs. It features rich user experiences such as NGO dashboards for data visualization and a community mapping system.
 
-## Built with v0
+## 🚀 Features
 
-This repository is linked to a [v0](https://v0.app) project. You can continue developing by visiting the link below -- start new chats to make changes, and v0 will push commits directly to this repo. Every merge to `main` will automatically deploy.
+- **NGO Dashboards**: Interactive metrics and applications visualization utilizing `recharts`.
+- **Community Needs Mapping**: Geographically plot and view localized community requirements utilizing an interactive `Leaflet` map.
+- **Task Management System**: Complete handling of application tasks with robust form validations.
+- **Glassmorphic UI**: Beautiful, premium, and fully responsive user interface featuring modern design aesthetics.
+- **Notifications**: Integrated robust toast notification service to keep users seamlessly informed.
+- **Theming**: Automatic Dark and Light mode support.
 
-[Continue working on v0 →](https://v0.app/chat/projects/prj_KwNlZSJVWgG0caCfxLLhKoWE9q7U)
+## 💻 Tech Stack
 
-## Getting Started
+### Core
+- **Framework**: Next.js 16 (App Router)
+- **Library**: React 19
+- **Language**: TypeScript
 
-First, run the development server:
+### Styling & UI component architecture
+- **CSS Framework**: Tailwind CSS v4
+- **UI Primitives**: Radix UI (shadcn/ui architecture)
+- **Icons**: Lucide React
+- **Animations**: tw-animate-css
 
+### Key Functionalities
+- **Data Visualization**: Recharts
+- **Mapping**: Leaflet
+- **Forms & Validation**: React Hook Form + Zod
+- **Notifications**: Sonner
+
+## 🛠️ Getting Started
+
+### Prerequisites
+Make sure you have Node.js installed (v18 or higher recommended).
+
+### Installation
+
+1. Clone the repository:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
+git clone https://github.com/Moksh-Rastogi/JanSetu_ui.git
+cd JanSetu_ui
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Install dependencies:
+Using npm:
+```bash
+npm install
+```
+Or using pnpm:
+```bash
+pnpm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Run the development server:
+```bash
+npm run dev
+# or pnpm dev
+```
 
-## Learn More
+4. Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-To learn more, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-- [v0 Documentation](https://v0.app/docs) - learn about v0 and how to use it.
-
-<a href="https://v0.app/chat/api/kiro/clone/Moksh-Rastogi/janSetu_ui1-rd" alt="Open in Kiro"><img src="https://pdgvvgmkdvyeydso.public.blob.vercel-storage.com/open%20in%20kiro.svg?sanitize=true" /></a>
+## 📂 Project Structure
+- `/app` - Next.js App Router endpoints and primary pages.
+- `/components` - Reusable UI components (buttons, cards, forms, maps).
+- `/lib` - Utility functions and shared definitions.
+- `/hooks` - Custom React hooks.
+- `/public` - Static assets.
